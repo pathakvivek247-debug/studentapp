@@ -1,0 +1,15 @@
+---
+- hosts: localhost
+  connection: local
+
+  tasks:
+
+    - name: Create deployment directory
+      file:
+        path: /tmp/deployment
+        state: directory
+
+    - name: Copy jar file
+      copy:
+        src: target/studentapp-1.0-SNAPSHOT.jar
+        dest: /tmp/deployment/
