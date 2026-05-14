@@ -9,7 +9,7 @@ pipeline {
 
         stage('Clone') {
             steps {
-                git 'https://github.com/vivek/studentapp.git/'
+                git 'https://github.com/pathakvivek247-debug/studentapp.git'
             }
         }
 
